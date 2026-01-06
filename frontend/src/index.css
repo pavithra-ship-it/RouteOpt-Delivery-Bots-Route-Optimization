@@ -1,0 +1,26 @@
+body {
+margin: 0;
+padding: 0;
+background: #f5f6fa;
+font-family: Arial, sans-serif;
+}
+button {
+padding: 8px 12px;
+background: #1976d2;
+color: white;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+margin-top: 8px;
+}
+input {
+padding: 6px;
+margin-right: 6px;
+margin-top: 6px;
+}
+pre {
+background: #fff;
+padding: 16px;
+border-radius: 6px;
+box-shadow: 0 0 4px rgba(0,0,0,0.1);
+}

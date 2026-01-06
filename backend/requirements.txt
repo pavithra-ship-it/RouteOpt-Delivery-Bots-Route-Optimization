@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+xgboost
+sqlalchemy
+psycopg2-binary
+geopy
+folium
+python-multipart
+pydantic
+joblib
+pytest
